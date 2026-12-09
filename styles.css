@@ -1,0 +1,174 @@
+:root {
+    color-scheme: light;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #172033;
+    background: #f4f6fb;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    background: #f4f6fb;
+}
+
+.page-shell {
+    width: min(100% - 40px, 1040px);
+    margin: 0 auto;
+    padding: 56px 0 32px;
+}
+
+.page-header {
+    margin-bottom: 28px;
+}
+
+.eyebrow {
+    margin: 0 0 12px;
+    color: #d92332;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+}
+
+h1 {
+    margin: 0;
+    color: #172033;
+    font-size: clamp(2rem, 5vw, 3.25rem);
+    letter-spacing: -0.04em;
+    line-height: 1.1;
+}
+
+.intro {
+    margin: 14px 0 0;
+    color: #5c6678;
+    font-size: 1.05rem;
+}
+
+.atalhos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.schedule-card {
+    overflow: hidden;
+    border: 1px solid #e4e8f0;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 14px 36px rgba(23, 32, 51, 0.08);
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+.schedule-table {
+    width: 100%;
+    min-width: 680px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.schedule-table caption {
+    padding: 22px 24px 14px;
+    color: #5c6678;
+    font-size: 0.9rem;
+    text-align: left;
+}
+
+.schedule-table th,
+.schedule-table td {
+    padding: 16px 24px;
+    border-bottom: 1px solid #e8ebf1;
+}
+
+.schedule-table thead th {
+    background: #202b45;
+    color: #ffffff;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.schedule-table thead .table-title th {
+    padding-top: 4px;
+    padding-bottom: 16px;
+    background: #ffffff;
+    color: #172033;
+    font-size: 1.05rem;
+    letter-spacing: normal;
+    text-transform: none;
+}
+
+.schedule-table tbody th[scope="row"] {
+    width: 22%;
+    color: #172033;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.schedule-table tbody td {
+    color: #4b5567;
+}
+
+.schedule-table tbody tr:nth-child(even) {
+    background: #f8f9fc;
+}
+
+.schedule-table tbody tr:not(.Musculação):hover {
+    background: #eef1f7;
+}
+
+.schedule-table tbody tr:last-child > * {
+    border-bottom: 0;
+}
+
+.schedule-table tbody tr.Musculação > * {
+    background: #d92332;
+    color: #ffffff;
+}
+
+#musculacao,
+#aulas {
+    scroll-margin-top: 20px;
+}
+
+.page-footer {
+    padding-top: 22px;
+    color: #7a8495;
+    font-size: 0.88rem;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .page-shell {
+        width: min(100% - 28px, 1040px);
+        padding-top: 36px;
+    }
+
+    .schedule-table th,
+    .schedule-table td {
+        padding: 14px 16px;
+    }
+
+    .schedule-table caption {
+        padding-right: 16px;
+        padding-left: 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
